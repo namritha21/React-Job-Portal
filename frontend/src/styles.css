@@ -1,0 +1,3 @@
+/* keep styles minimal; main styles in index.html for quick start */
+.fade-enter{opacity:0;transform:translateY(6px)}
+.fade-enter-active{opacity:1;transform:none;transition:all .2s}
